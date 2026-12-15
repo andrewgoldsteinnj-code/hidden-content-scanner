@@ -1,0 +1,4 @@
+target/
+site/scanner.wasm
+__pycache__/
+.env
