@@ -1,0 +1,23 @@
+[package]
+name = "hidden-content-scanner"
+version = "0.1.0"
+edition = "2024"
+description = "Finds hidden text in resumes, HTML, SVG and PDF. Standard library only."
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "hidden-scan"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+panic = "abort"
+strip = true
+codegen-units = 1
