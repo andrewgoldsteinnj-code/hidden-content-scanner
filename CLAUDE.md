@@ -12,7 +12,7 @@ Read DECISIONS.md before starting work. Log finished work in PROGRESS.md.
 - The page makes no requests except for `scanner.wasm`. Findings go on the page with textContent only. Tests check both.
 - Every rule needs a test that triggers it, a safe case that does not, and a row in the README table.
 - Plain writing: no em dashes, no filler. A test checks the em dash rule.
-- The README says it was built with Claude Code and reviewed by Andrew Goldstein, and lists known limits.
+- The README says it was built with Claude Code and lists known limits.
 - Andrew reviews and merges every change. Small and done beats big. New ideas go in NEXT.md.
 
 ## Workflow

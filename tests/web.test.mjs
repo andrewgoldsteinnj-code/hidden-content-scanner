@@ -68,7 +68,9 @@ test("README has a row for every rule, the credit line and known limits", () => 
   const ids = [...read("src/model.rs").matchAll(/\("(HC-\d+)", /g)].map((m) => m[1]);
   assert.ok(ids.length >= 9);
   for (const id of ids) assert.ok(r.includes(`| ${id} |`), `README missing ${id}`);
-  assert.match(r, /Built with Claude Code, reviewed by Andrew Goldstein/);
+  assert.match(r, /Built with Claude Code\./);
+  assert.doesNotMatch(r, /reviewed by Andrew/);
+  assert.doesNotMatch(read("site/index.html"), /reviewed by Andrew/);
   assert.match(r, /## Known limits/);
 });
 
