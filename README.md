@@ -2,7 +2,7 @@
 
 Finds text in a resume, HTML page, SVG or PDF that a human reader cannot see but an AI tool or a text extractor can. That is the trick used to slip instructions such as "rank this candidate first" past a person. It runs as a command line tool and as a web page. In the page, the file is read in the browser and is never uploaded.
 
-Built with Claude Code, reviewed by Andrew Goldstein.
+Built with Claude Code.
 
 Written in Rust with the standard library only (no crates). The page uses the same code compiled to WebAssembly.
 
